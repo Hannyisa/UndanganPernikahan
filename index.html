@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan - Alvaro & Kathrina</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Sacramento&family=Work+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section id="cover" class="d-flex align-items-center justify-content-center text-center text-white">
+        <div data-aos="fade-up" data-aos-duration="1500">
+            <h4 class="mb-3" style="letter-spacing: 3px;">THE WEDDING OF</h4>
+            <h1 class="display-1">Alvaro & Kathrina</h1>
+            <p class="lead mt-3">Minggu, 17 Agustus 2025</p>
+            <button class="btn btn-outline-light mt-4 px-5 py-2 btn-buka" onclick="bukaUndangan()">Buka Undangan</button>
+        </div>
+    </section>
+
+   <section id="mempelai" class="py-5 bg-white text-center">
+    <div class="container" data-aos="fade-up">
+        <h2 class="display-4 mb-5 color-blue" style="font-family: 'Sacramento', cursive;">Mempelai</h2>
+        <div class="row align-items-center justify-content-center">
+            
+            <div class="col-md-5 mb-4">
+                <div class="profile-frame mb-3 mx-auto shadow-lg" style="width: 250px; height: 250px; border-radius: 50%; border: 8px solid #f0f7ff; overflow: hidden; background-color: #eee;">
+                    <img src="https://images.pexels.com/photos/1043471/pexels-photo-1043471.jpeg?auto=compress&cs=tinysrgb&w=600" 
+                         alt="Alvaro Immanuel" 
+                         style="width: 100%; height: 100%; object-fit: cover; object-position: top;">
+                </div>
+                <h3 class="name-text" style="font-family: 'Sacramento', cursive; font-size: 2.5rem;">Alvaro Immanuel</h3>
+                <p class="text-muted">Putra bungsu dari <br> <strong>Bpk. Arlo Dewantara & Ibu Mauren Clarissa</strong></p>
+            </div>
+
+            <div class="col-md-2 mb-4">
+                <h2 class="display-4 color-blue" style="font-family: 'Sacramento', cursive;">&</h2>
+            </div>
+
+            <div class="col-md-5 mb-4">
+                <div class="profile-frame mb-3 mx-auto shadow-lg" style="width: 250px; height: 250px; border-radius: 50%; border: 8px solid #f0f7ff; overflow: hidden; background-color: #eee;">
+                    <img src="https://images.pexels.com/photos/1181690/pexels-photo-1181690.jpeg?auto=compress&cs=tinysrgb&w=600" 
+                         alt="Kathrina Alicia" 
+                         style="width: 100%; height: 100%; object-fit: cover; object-position: center;">
+                </div>
+                <h3 class="name-text" style="font-family: 'Sacramento', cursive; font-size: 2.5rem;">Kathrina Alicia</h3>
+                <p class="text-muted">Putri pertama dari <br> <strong>Bpk. Julian Alamsyah & Ibu Safia Anindya</strong></p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <section id="acara" class="py-5 text-center text-white bg-navy">
+        <div class="container" data-aos="zoom-in">
+            <h2 class="display-4 mb-5 font-accent">Detail Acara</h2>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-5">
+                    <div class="card-event p-4 shadow">
+                        <h4 class="color-sky">Akad Nikah</h4>
+                        <hr>
+                        <p>08.00 - 10.00 WIB</p>
+                        <p>Masjid Raya Biru, Jakarta</p>
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="card-event p-4 shadow">
+                        <h4 class="color-sky">Resepsi</h4>
+                        <hr>
+                        <p>11.00 - Selesai</p>
+                        <p>Gedung Samudra, Jakarta</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-5 pt-4">
+                <h4 class="mb-4">Lokasi Acara</h4>
+                <div class="ratio ratio-21x9 shadow rounded overflow-hidden">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.66639589345!2d106.8249641!3d-6.1753924!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69fbd2f033230b%3A0xf6a827476e336338!2sMonumen%20Nasional!5e0!3m2!1sid!2sid!4v1700000000000" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <section id="galeri" class="py-5 bg-light-blue">
+        <div class="container text-center" data-aos="fade-up">
+            <h2 class="display-4 mb-5 color-blue">Galeri Foto</h2>
+            <div class="row g-3">
+                <div class="col-6 col-md-4">
+                    <div class="gallery-container shadow-sm rounded overflow-hidden">
+                        <img src="https://images.pexels.com/photos/2253870/pexels-photo-2253870.jpeg?auto=compress&cs=tinysrgb&w=600" class="img-fluid" alt="Wedding Celebration">
+                    </div>
+                </div>
+                <div class="col-6 col-md-4">
+                    <div class="gallery-container shadow-sm rounded overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1591561954555-607968c989ab?q=80&w=600" class="img-fluid" alt="Cincin Pernikahan">
+                    </div>
+                </div>
+                <div class="col-6 col-md-4">
+                    <div class="gallery-container shadow-sm rounded overflow-hidden">
+                        <img src="https://images.pexels.com/photos/2306281/pexels-photo-2306281.jpeg?auto=compress&cs=tinysrgb&w=600" class="img-fluid" alt="Wedding Table">
+                    </div>
+                </div>
+                <div class="col-6 col-md-6">
+                    <div class="gallery-container shadow-sm rounded overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=800" class="img-fluid" alt="Wedding Details">
+                    </div>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="gallery-container shadow-sm rounded overflow-hidden">
+                        <img src="https://images.pexels.com/photos/1161372/pexels-photo-1161372.jpeg?auto=compress&cs=tinysrgb&w=800" class="img-fluid" alt="Wedding Bouquet">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="hadiah" class="py-5 bg-white text-center">
+        <div class="container" data-aos="fade-up">
+            <h2 class="display-4 mb-5 color-blue">Kado Digital</h2>
+            <p class="mb-5">Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Namun jika Anda ingin memberi hadiah, kami sediakan fitur kado digital berikut:</p>
+            
+            <div class="row justify-content-center g-4">
+                <div class="col-md-4">
+                    <div class="p-4 border rounded shadow-sm">
+                        <h5>Bank Central Asia (BCA)</h5>
+                        <p class="fw-bold mt-3">123456789</p>
+                        <p class="small text-muted">a.n Alvaro Immanuel</p>
+                        <button class="btn btn-sm btn-outline-primary" onclick="copyToClipboard('123456789')">Salin Rekening</button>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 border rounded shadow-sm">
+                        <h5>E-Wallet (DANA/OVO)</h5>
+                        <p class="fw-bold mt-3">0812-3456-7890</p>
+                        <p class="small text-muted">a.n Kathrina Alicia</p>
+                        <button class="btn btn-sm btn-outline-primary" onclick="copyToClipboard('081234567890')">Salin Nomor</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="guestbook" class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-6 shadow-lg p-5 rounded bg-white border-top-blue" data-aos="fade-up">
+                    <h2 class="text-center mb-4 color-blue">Buku Tamu</h2>
+                    <form id="formTamu">
+                        <div class="mb-3">
+                            <input type="text" id="namaTamu" class="form-control border-blue" placeholder="Nama Lengkap" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea id="ucapanTamu" class="form-control border-blue" rows="3" placeholder="Berikan doa restu..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-navy w-100">Kirim Ucapan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-navy text-white text-center py-4">
+        <p class="mb-0">© 2025 Alvaro & Kathrina Wedding | Dibuat dengan ❤️ oleh <strong>Hanna Nurhasanah</strong></p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Inisialisasi Animasi AOS
+        AOS.init();
+        
+        // Fungsi Salin (Tambahan jika script.js belum ada)
+        function copyToClipboard(text) {
+            navigator.clipboard.writeText(text);
+            alert("Berhasil menyalin: " + text);
+        }
+    </script>
+</body>
+</html>
